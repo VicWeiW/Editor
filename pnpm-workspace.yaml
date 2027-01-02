@@ -1,0 +1,6 @@
+packages:
+  - "apps/frontend/*"
+  - "apps/server"
+  - "packages/shared"
+  - "packages/editor/*"
+  - "packages/lowcode/*"
